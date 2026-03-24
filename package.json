@@ -1,0 +1,18 @@
+{
+  "name": "example",
+  "type": "module",
+  "collaborators": [
+    "siaeyy"
+  ],
+  "version": "0.0.0",
+  "files": [
+    "example_bg.wasm",
+    "example.js",
+    "example.d.ts"
+  ],
+  "main": "example.js",
+  "types": "example.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
